@@ -231,3 +231,16 @@ Cada endpoint cuenta con documentación clara de:
 **Corrección aplicada**: Se revisaron previamente `AGENTS.md`, `.agents/rules` (incluyendo la Regla 16) y `memory-bank`; luego se creó `EJERCICIOS/ValidaciónReglas6.md` con la lista enumerada de pasos del proceso. Finalmente, se registró esta ejecución en `EJERCICIOS/verificacion.md` para mantener trazabilidad y cumplimiento del estándar documental del proyecto.
 
 ---
+
+## Tarea 14: Mejorar accesibilidad del dashboard
+
+**Fecha**: 2026-11-29
+**Realizado por**: Copilot - Frontend Agent
+
+**Situación anterior**: El dashboard no ofrecía enlace para saltar al contenido, estado de carga/error accesible ni foco visible explícito. Los títulos de tarjetas y las etiquetas KPI no usaban una jerarquía semántica y el documento conservaba un título genérico.
+
+**Corrección aplicada**: Se añadieron el enlace de salto, estados accesibles, nombres semánticos, foco visible, ocultación de elementos decorativos y título descriptivo. Lint, build y los 5 tests existentes pasan. No se ejecutó axe/Lighthouse ni navegación real con lector de pantalla; la interacción accesible de los gráficos queda pendiente y no se declara conformidad WCAG completa.
+
+**Archivos**: `frontend/index.html`, `frontend/src/App.tsx`, `frontend/src/index.css`, componentes de encabezado/KPI/tarjeta/skeleton.
+
+---
