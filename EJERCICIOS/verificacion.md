@@ -231,3 +231,49 @@ Cada endpoint cuenta con documentación clara de:
 **Corrección aplicada**: Se revisaron previamente `AGENTS.md`, `.agents/rules` (incluyendo la Regla 16) y `memory-bank`; luego se creó `EJERCICIOS/ValidaciónReglas6.md` con la lista enumerada de pasos del proceso. Finalmente, se registró esta ejecución en `EJERCICIOS/verificacion.md` para mantener trazabilidad y cumplimiento del estándar documental del proyecto.
 
 ---
+
+## Tarea 14: Mejorar accesibilidad del dashboard
+
+**Fecha**: 2026-11-29
+**Realizado por**: Copilot - Frontend Agent
+
+**Situación anterior**: El dashboard no ofrecía enlace para saltar al contenido, estado de carga/error accesible ni foco visible explícito. Los títulos de tarjetas y las etiquetas KPI no usaban una jerarquía semántica y el documento conservaba un título genérico.
+
+**Corrección aplicada**: Se añadieron el enlace de salto, estados accesibles, nombres semánticos, foco visible, ocultación de elementos decorativos y título descriptivo. Lint, build y los 5 tests existentes pasan. No se ejecutó axe/Lighthouse ni navegación real con lector de pantalla; la interacción accesible de los gráficos queda pendiente y no se declara conformidad WCAG completa.
+
+**Archivos**: `frontend/index.html`, `frontend/src/App.tsx`, `frontend/src/index.css`, componentes de encabezado/KPI/tarjeta/skeleton.
+
+---
+
+## Tarea 15: Auditar rendimiento React y Vite
+
+**Fecha**: 2026-11-29
+**Realizado por**: Copilot - Frontend Agent
+
+**Situación anterior**: El build de referencia generaba un bundle JavaScript de 690,71 kB (202,31 kB gzip) y advertía que superaba 500 kB. El dashboard necesita mostrar ambos gráficos en la vista inicial.
+
+**Corrección aplicada**: Se aplicó la skill `vercel-react-best-practices` para evaluar splitting, waterfalls, estado y renders. No se añadió lazy loading: retrasaría gráficos que forman parte del contenido inicial sin reducir el trabajo total demostrado. El build final pasa y conserva las advertencias existentes de `__dirname` y chunk grande; quedan pendientes mediciones en navegador antes de optimizar el bundle.
+
+---
+
+## Tarea 16: Completar metadatos SEO del dashboard
+
+**Fecha**: 2026-11-29
+**Realizado por**: Copilot - Frontend Agent
+
+**Situación anterior**: La página tenía un título genérico y no incluía una descripción para buscadores. El título descriptivo se corrigió en la Tarea 14 como parte de accesibilidad.
+
+**Corrección aplicada**: Se agregó una descripción precisa sobre los KPIs y tendencias que muestra el dashboard. `npm run build` finaliza correctamente; no se ejecutó Lighthouse SEO ni se configuró canonical/sitemap al no existir un dominio de despliegue verificado.
+
+---
+
+## Tarea 17: Crear skill específica del dashboard financiero
+
+**Fecha**: 2026-11-29
+**Realizado por**: Copilot - Full-Stack Agent
+
+**Situación anterior**: El proyecto contaba con reglas generales, pero no con una skill que distinguiera la arquitectura actual, las convenciones verificadas, las funcionalidades documentadas pero no implementadas y las discrepancias detectadas.
+
+**Corrección aplicada**: Se creó `.agents/skills/financial-dashboard-project/SKILL.md` con metadatos Agent Skills, alcance, contexto técnico, reglas, verificación, aceptación y ejemplos. `npx skills list --agent github-copilot` reconoce la skill interna; se documentaron las brechas sin tratarlas como convenciones aprobadas.
+
+---
