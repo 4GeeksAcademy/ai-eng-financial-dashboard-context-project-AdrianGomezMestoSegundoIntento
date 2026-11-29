@@ -57,6 +57,13 @@ Contenido:
 
 **Leer si**: Necesitas saber qué está roto, qué falta, o por dónde empezar una tarea.
 
+### 4️⃣ [progress.md](./progress.md)
+**Registro de Intervenciones**
+
+Resume las skills cargadas y aplicadas, los cambios y verificaciones de la intervención actual, las decisiones técnicas y los asuntos pendientes.
+
+**Leer si**: Necesitas conocer el estado más reciente del trabajo realizado por agentes.
+
 ---
 
 ## 🎯 Cómo Usar Este Memory Bank
@@ -118,7 +125,7 @@ Cuando realices cambios significativos en el proyecto:
    - Cambios en dependencias → `02-tech-stack.md`
    - Cambios en estado o prioridades → `03-current-state.md`
 
-2. **Registra tu tarea** en `../verificacion.md` siguiendo Regla 16:
+2. **Registra tu tarea** en `../EJERCICIOS/verificacion.md` siguiendo Regla 16:
    ```markdown
    ## Tarea X: Nombre descriptivo
    
