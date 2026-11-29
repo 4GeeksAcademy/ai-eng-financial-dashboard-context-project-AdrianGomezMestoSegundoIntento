@@ -7,15 +7,12 @@ Este directorio contiene configuración y guías para que agentes IA trabajen ef
 ```
 .agents/
 ├── README.md           ← Este archivo
-├── rules/              ← Reglas del proyecto
-│   ├── README.md           (Índice completo)
-│   ├── SUMMARY.txt         (Resumen rápido)
-│   ├── 01-structure-separation.md
-│   ├── 02-component-modularity.md
-│   ├── 03-python-type-hints.md
-│   ... (13 reglas más)
-│   └── 15-env-example.md
-└── skills/             ← (Futuro) Habilidades personalizadas
+├── rules/              ← 16 reglas del proyecto
+│   ├── README.md       (Índice completo)
+│   ├── SUMMARY.txt     (Resumen rápido)
+│   └── <rule>.md
+└── skills/             ← Skills instaladas y propias
+    └── <skill>/SKILL.md
 ```
 
 ## 🎯 Propósito
@@ -26,6 +23,15 @@ Las reglas en `.agents/rules/` establecen estándares que:
 - ✅ Previenen errores comunes
 - ✅ Facilitan onboarding de nuevos contribuidores
 
+## Skills disponibles
+
+- `accessibility`: auditorías y mejoras de accesibilidad web.
+- `vercel-react-best-practices`: rendimiento y patrones React; aplicar recomendaciones específicas de Next.js solo si el proyecto usa Next.js.
+- `seo`: metadatos, rastreo y prácticas SEO técnicas.
+- `financial-dashboard-project`: convenciones verificadas y procedimientos específicos de este repositorio.
+
+Las skills están instaladas para GitHub Copilot en `.agents/skills/`. Comprueba su disponibilidad con `npx skills list --agent github-copilot`.
+
 ## 🚀 Para Agentes IA
 
 Cuando trabajes en este proyecto:
@@ -33,8 +39,8 @@ Cuando trabajes en este proyecto:
 ### 1. **Cargar reglas al inicio**
 ```
 Lee estas reglas antes de cualquier tarea:
-→ EJERCICIOS/agents/rules/README.md
-→ EJERCICIOS/agents/rules/SUMMARY.txt
+→ .agents/rules/README.md
+→ .agents/rules/SUMMARY.txt
 ```
 
 ### 2. **Validar código generado**
